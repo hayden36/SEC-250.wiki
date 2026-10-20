@@ -72,5 +72,4 @@ denial of service.
 1. Why do you think some ports show as “filtered” instead of “open” or “closed”? What does this tell you about network configuration?
   1. Filtered ports are ones that nmap sent a request to but was unable to determine whether it was open or not. This means that some networks and devices will block traffic instead of rejecting it.
 1. Why is it important to only scan networks and systems you have permission to scan? What could be the consequences of doing so unauthorized?
-  1. It can cause a lot of traffic. Scanning can also reveal what systems and services are being used. This can be a security risk.
-
+  1. It can cause a lot of traffic. Scanning can also reveal what systems and services are being used. This can be a security risk. Unauthorized scanning can result in actions being taken against you. You might lose permission to access the network or access a computer. There might also be disciplinary actions taken against you if this is a work or educational institution.
